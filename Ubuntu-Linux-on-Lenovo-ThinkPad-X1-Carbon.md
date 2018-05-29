@@ -33,7 +33,23 @@ Included Warranty: 3 Year On-site
 
 **User guide**: [https://download.lenovo.com/pccbbs/mobiles_pdf/x1_carbon_5th_ug_en.pdf?linkTrack=PSP:ProductInfo:UserGuide](https://download.lenovo.com/pccbbs/mobiles_pdf/x1_carbon_5th_ug_en.pdf?linkTrack=PSP:ProductInfo:UserGuide)
 
+
+
+
+
+
+
 # Installation Steps
+
+1. [Create a Bootable disk on Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
+   1. https://rufus.akeo.ie/
+   1. https://www.ubuntu.com/download
+1. Reboot with your USB plugged in
+
+
+
+
+
 
 # Outstanding Problems
 
