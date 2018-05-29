@@ -44,7 +44,11 @@ Included Warranty: 3 Year On-site
 1. [Create a Bootable disk on Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
    1. https://rufus.akeo.ie/
    1. https://www.ubuntu.com/download
-1. Reboot with your USB plugged in
+1. Reboot with your USB plugged in in order to test Ubuntu behaves well with your machine, or find out what doesn't. Real installation starts then!
+1. Check if UEFI is used or not. If used, check your EFI settings to **disable `Secure Boot`**. (`BOOT Settings` > ``)
+1. Shrink Windows partition
+   1. From Windows, open Command Prompt and run `diskmgmt.msc` to start **Disk management** utility.
+   1. Windows takes hell of a place, I took all the rest to shrink its partition
 
 
 
