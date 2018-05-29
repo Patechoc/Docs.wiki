@@ -55,7 +55,8 @@ Included Warranty: 3 Year On-site
 
 # References
 
-* [Closest existing guide found](https://mensfeld.pl/2018/05/lenovo-thinkpad-x1-carbon-6th-gen-2018-ubuntu-18-04-tweaks/) **To be followed**
+* [Installing Ubuntu alongside Windows 10](https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/)
+* [Closest existing guide found](https://mensfeld.pl/2018/05/lenovo-thinkpad-x1-carbon-6th-gen-2018-ubuntu-18-04-tweaks/) **NOT USED YET**, not experienceing problem with touchPad nor the trackBall when running Ubuntu from the USB stick
 * [Nice guide](https://github.com/rcasero/doc/wiki/Ubuntu-linux-on-Dell-XPS-15-(9560)) I used on my previous machine that I keep here as template
 * [Older Ubuntu. Same machine but older generation](https://github.com/faf0/thinkpad-scripts): **NOT USED YET!!!** just kept here in case
 * [Older Ubuntu. other ThinkPad](https://gist.github.com/okapies/de0d08f9e3c8bcb2b76a33b68f62a48c): **NOT USED YET!!!** just kept here in case
